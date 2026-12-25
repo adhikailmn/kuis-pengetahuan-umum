@@ -1,0 +1,9 @@
+# File laporan, gambar, dan berkas sementara tidak diunggah ke repo kode
+*.pdf
+*.html
+*.jpg
+*.jpeg
+*.png
+*.svg
+LAPORAN_TUGAS_PROYEK.md
+.DS_Store
